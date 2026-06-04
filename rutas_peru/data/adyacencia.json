@@ -1,0 +1,7 @@
+{
+    "Puno": ["Arequipa", "Cusco", "Moquegua", "Tacna"],
+    "Arequipa": ["Puno", "Cusco", "Moquegua"],
+    "Cusco": ["Puno", "Arequipa"],
+    "Moquegua": ["Puno", "Arequipa", "Tacna"],
+    "Tacna": ["Puno", "Moquegua"]
+}
